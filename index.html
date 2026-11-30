@@ -1,0 +1,96 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#191713">
+<title>The Marchlands — Crown &amp; Clay</title>
+<link rel="icon" href="assets/crest.svg" type="image/svg+xml">
+<link rel="stylesheet" href="src/style.css">
+</head>
+<body>
+<noscript><p class="no-script">Enable JavaScript to play Crown &amp; Clay. The game runs entirely in your browser.</p></noscript>
+<svg class="symbols" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+  <symbol id="crest" viewBox="0 0 40 44"><path d="M3 4 20 1l17 3v18c0 9-6 15-17 21C9 37 3 31 3 22Z" fill="currentColor" fill-opacity=".09"/><path d="M6 7l14-3 14 3v15c0 7-5 13-14 18C11 35 6 29 6 22Z" fill="none" stroke="currentColor" stroke-width=".6"/><path fill="currentColor" d="m20 9 2 4 4 1-2 1-2 4 4 2 5-8 1 8-2 5-5-3 4 7-5-1-4 7-4-7-5 1 4-7-5 3-2-5 1-8 5 8 4-2-1-5z"/></symbol>
+  <symbol id="coin" viewBox="0 0 24 24"><circle cx="12" cy="12" r="8.5"/><circle cx="12" cy="12" r="5.5"/><path d="m12 8 2 4-2 4-2-4z"/></symbol>
+  <symbol id="people" viewBox="0 0 24 24"><circle cx="9" cy="8" r="3"/><path d="M3 20v-2a5 5 0 0 1 5-5h2a5 5 0 0 1 5 5v2zm13-15a3 3 0 1 1 0 6m1 3a4 4 0 0 1 4 4v2h-3"/></symbol>
+  <symbol id="wheat" viewBox="0 0 24 24"><path d="M6 21 19 8M10 17c-5 0-6-4-5-7 4 1 5 3 5 7Zm4-4c-5 0-5-4-4-7 4 1 4 4 4 7Zm3-3c-2-4 0-7 3-7 1 3 0 5-3 7ZM10 17c3-4 7-4 10-2-3 3-7 5-10 2Z"/></symbol>
+  <symbol id="sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 2v3m0 14v3M2 12h3m14 0h3M5 5l2 2m10 10 2 2M5 19l2-2M17 7l2-2"/></symbol>
+  <symbol id="settings" viewBox="0 0 24 24"><path d="m9 3-1 3-3 1-2 3 2 2-1 3 2 3 3-1 2 4h3l1-3 4-1 2-3-2-2 1-3-2-3-3 1-2-4Z"/><circle cx="12" cy="12" r="3"/></symbol>
+  <symbol id="map" viewBox="0 0 24 24"><path d="m3 6 6-3 6 3 6-3v15l-6 3-6-3-6 3zm6-3v15m6-12v15"/></symbol>
+  <symbol id="shield" viewBox="0 0 24 24"><path d="M4 5l8-3 8 3v7c0 4-4 8-8 10-4-2-8-6-8-10Zm8 1v11m-4-7h8"/></symbol>
+  <symbol id="bag" viewBox="0 0 24 24"><path d="M4 8h16l1 13H3Zm4 0V6a4 4 0 0 1 8 0v2M4 13h16m-10-1v4h4v-4"/></symbol>
+  <symbol id="book" viewBox="0 0 24 24"><path d="M12 5c-3-2-7-2-10-1v15c3-1 7-1 10 1 3-2 7-2 10-1V4c-3-1-7-1-10 1Zm0 0v15M6 8h3m-3 4h3m6-4h3m-3 4h3"/></symbol>
+  <symbol id="flag" viewBox="0 0 24 24"><path d="M5 22V3m0 1c6-5 10 4 16 0v11c-6 4-10-5-16 0"/></symbol>
+  <symbol id="swords" viewBox="0 0 24 24"><path d="m3 3 5 1 11 13-2 2L4 8Zm12 18 6-6M6 18l-3 3m15-3 3 3M3 15l6 6m4-12 4-5 4-1-1 5-4 5m-5 2-4 4-2-2 4-4"/></symbol>
+  <symbol id="castle" viewBox="0 0 24 24"><path d="M3 21V9h2v3h3V5h2v3h4V5h2v7h3V9h2v12zm7 0v-4a2 2 0 0 1 4 0v4M7 15v2m10-2v2"/></symbol>
+  <symbol id="home" viewBox="0 0 24 24"><path d="m2 11 10-8 10 8M5 10v11h14V10m-10 11v-7h6v7"/></symbol>
+  <symbol id="horse" viewBox="0 0 24 24"><path d="M6 21h13M8 21v-4l5-4-4 1-3-3 5-5 1-3 3 3 4 3 1 7-2 5M9 11h.01"/></symbol>
+  <symbol id="arrow" viewBox="0 0 24 24"><path d="M4 12h15m-6-6 6 6-6 6"/></symbol>
+  <symbol id="chevron" viewBox="0 0 24 24"><path d="m9 6 6 6-6 6"/></symbol>
+  <symbol id="heart" viewBox="0 0 24 24"><path d="M12 20 4 12c-5-6 4-11 8-5 4-6 13-1 8 5z"/></symbol>
+  <symbol id="smile" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M8 14a4 4 0 0 0 8 0M9 9h.01M15 9h.01"/></symbol>
+  <symbol id="target" viewBox="0 0 24 24"><circle cx="12" cy="12" r="7"/><circle cx="12" cy="12" r="2"/><path d="M12 2v3m0 14v3M2 12h3m14 0h3"/></symbol>
+  <symbol id="plus" viewBox="0 0 24 24"><path d="M5 12h14M12 5v14"/></symbol>
+  <symbol id="minus" viewBox="0 0 24 24"><path d="M5 12h14"/></symbol>
+  <symbol id="pause" viewBox="0 0 24 24"><path d="M9 5v14m6-14v14" stroke-width="2.5"/></symbol>
+  <symbol id="play" viewBox="0 0 24 24"><path d="m9 5 11 7-11 7z" fill="currentColor" stroke="none"/></symbol>
+  <symbol id="fast" viewBox="0 0 24 24"><path d="m3 6 9 6-9 6zm9 0 9 6-9 6z" fill="currentColor" stroke="none"/></symbol>
+  <symbol id="mouse" viewBox="0 0 24 24"><rect x="6" y="2" width="12" height="20" rx="6"/><path d="M12 3v6M6 10h12"/></symbol>
+  <symbol id="close" viewBox="0 0 24 24"><path d="m6 6 12 12M18 6 6 18"/></symbol>
+  <symbol id="camp" viewBox="0 0 24 24"><path d="m2 21 10-17 10 17Zm6 0 4-7 4 7M9 2l3 2 3-2"/></symbol>
+  <symbol id="help" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M9 9a3 3 0 1 1 5 2c-1 1-2 1-2 3m0 3h.01"/></symbol>
+</svg>
+<header class="topbar">
+  <a class="brand" href="#campaign" aria-label="Crown and Clay campaign"><svg class="crest"><use href="#crest"/></svg><div><strong>CROWN <em>&amp;</em> CLAY</strong><span>THE MARCHLANDS</span></div></a>
+  <div class="resources" id="resources" aria-label="Company resources"></div>
+  <div class="header-right"><div class="date"><svg class="icon"><use href="#sun"/></svg><div><strong id="date">22 Bloomtide, 1274</strong><span id="daytime">SPRING · DAWN</span></div></div><button class="icon-btn settings" data-panel="settings" title="Settings" aria-label="Settings"><svg class="icon"><use href="#settings"/></svg></button></div>
+</header>
+<nav class="navigation" aria-label="Game screens">
+  <div class="nav-tabs">
+    <button data-panel="campaign" class="nav-tab active" aria-current="page"><svg class="icon"><use href="#map"/></svg>Campaign<kbd>M</kbd></button>
+    <button data-panel="company" class="nav-tab"><svg class="icon"><use href="#people"/></svg>Company<kbd>P</kbd></button>
+    <button data-panel="inventory" class="nav-tab"><svg class="icon"><use href="#bag"/></svg>Inventory<kbd>I</kbd></button>
+    <button data-panel="journal" class="nav-tab"><svg class="icon"><use href="#book"/></svg>Journal<kbd>J</kbd></button>
+    <button data-panel="realm" class="nav-tab"><svg class="icon"><use href="#flag"/></svg>Realm<kbd>R</kbd></button>
+  </div>
+  <span class="nav-status"><i></i> Sandbox campaign</span>
+</nav>
+<main class="game-layout" id="campaign">
+  <section class="map-view" id="map-view" aria-label="Interactive campaign map">
+    <div class="map-world" id="map-world">
+      <img class="terrain" src="assets/marchlands.jpg" alt="" draggable="false">
+      <svg class="map-lines" viewBox="0 0 1000 720" preserveAspectRatio="none" aria-hidden="true">
+        <defs><pattern id="grid" width="100" height="90" patternUnits="userSpaceOnUse"><path d="M100 0H0V90" fill="none" stroke="#e2cf98" stroke-width="1" opacity=".12"/></pattern></defs>
+        <rect width="1000" height="720" fill="url(#grid)"/>
+        <g class="rivers"><path d="M730 69C717 133 670 146 619 160S562 204 544 225 513 249 521 273 488 311 451 330 448 362 417 375 356 384 345 418 305 436 264 446 205 453 167 463"/><path d="M857 351Q811 341 775 370T713 409Q660 427 650 467T612 523Q604 552 579 581L563 660"/></g>
+        <g class="borders"><path d="M246 171 327 190 387 156 489 177 580 234 657 218 731 159 843 176 1000 147M188 502 283 489 332 521 421 506 475 466 558 469 614 424 690 434 743 492 843 509 921 475 1000 483"/></g>
+        <g id="roads" class="roads"></g><path id="travel-route" class="travel-route" d=""/>
+      </svg>
+      <div class="cartography" aria-hidden="true"><span class="region north">THE HIGH FELL</span><span class="region vale">R Y V E N &nbsp; V A L E</span><span class="region south">SOUTHREACH</span><span class="sea">The Greywater</span></div>
+      <div id="map-markers"></div>
+    </div>
+    <div class="map-vignette" aria-hidden="true"></div>
+    <div class="atlas-title"><div class="eyebrow"><i></i> CAMPAIGN MAP</div><h1>The Marchlands</h1><div class="atlas-caption"><span></span> THE WESTERN FRONTIER</div></div>
+    <svg viewBox="0 0 100 110" class="compass" aria-label="North is up"><circle cx="50" cy="56" r="28"/><circle cx="50" cy="56" r="23" stroke-dasharray="1 3"/><path d="M50 25 56 50 81 56 56 62 50 87 44 62 19 56 44 50Z"/><path class="needle" d="m50 25 6 25-6 6-6-6Z"/><path d="m36 42 28 28m0-28L36 70M50 56v31m0-31H19m31 0h31"/><text x="50" y="15">N</text><text x="50" y="103">S</text><text x="8" y="59">W</text><text x="92" y="59">E</text></svg>
+    <div class="map-legend"><span><i class="legend-city"></i>Town</span><span><i class="legend-castle"></i>Castle</span><span><i class="legend-village"></i>Village</span><span><i class="legend-party"></i>Hostile party</span></div>
+    <div class="map-tools" aria-label="Map controls"><button class="icon-btn" data-map="in" title="Zoom in" aria-label="Zoom in"><svg class="icon"><use href="#plus"/></svg></button><button class="icon-btn" data-map="out" title="Zoom out" aria-label="Zoom out"><svg class="icon"><use href="#minus"/></svg></button><button class="icon-btn" data-map="center" title="Center company" aria-label="Center company"><svg class="icon"><use href="#target"/></svg></button></div>
+    <div class="time-dock"><div id="march-status">CAMPAIGN PAUSED</div><div class="time-controls" aria-label="Time controls"><button class="active" data-speed="0" title="Pause (Space)" aria-label="Pause"><svg class="icon"><use href="#pause"/></svg></button><button data-speed="1" title="Normal speed" aria-label="Normal speed"><svg class="icon"><use href="#play"/></svg></button><button data-speed="3" title="Fast forward" aria-label="Fast forward"><svg class="icon"><use href="#fast"/></svg></button></div></div>
+    <div id="map-toast" class="map-toast" role="status"></div>
+  </section>
+  <aside class="sidebar" id="sidebar" aria-label="Company overview"></aside>
+</main>
+<footer class="statusbar"><div class="desktop-hint"><svg class="icon"><use href="#mouse"/></svg> Click to travel <b>·</b> Drag to pan <b>·</b> Scroll to zoom</div><div class="mobile-hint">Tap to travel <b>·</b> Drag to pan</div><span id="save-status"><i></i> Campaign saved</span><button data-panel="help"><svg class="icon"><use href="#help"/></svg> Controls</button></footer>
+<dialog id="panel"><div id="panel-content"></div></dialog>
+<section id="battle" class="battle-screen" hidden aria-label="Battlefield">
+  <canvas id="battle-canvas" tabindex="0" aria-label="Battlefield view"></canvas>
+  <div class="battle-hud"><div><div class="eyebrow">FIELD BATTLE</div><h2 id="battle-title">The Ryven Crossing</h2></div><div class="battle-forces" id="battle-forces"></div><button class="icon-btn" data-battle="retreat" title="Retreat" aria-label="Retreat"><svg class="icon"><use href="#close"/></svg></button></div>
+  <div class="battle-reticle" id="battle-reticle" aria-hidden="true"></div>
+  <div class="battle-player" id="battle-player"></div><div class="battle-feedback" id="battle-feedback" role="status"></div>
+  <div class="battle-commands"><button data-battle="hold">1 Hold</button><button data-battle="follow">2 Follow</button><button data-battle="charge">3 Charge</button><button data-battle="mount">H Mount</button></div>
+  <div class="battle-touch"><div class="dpad"><button data-move="up" aria-label="Forward">▲</button><button data-move="left" aria-label="Left">◀</button><button data-move="down" aria-label="Back">▼</button><button data-move="right" aria-label="Right">▶</button></div><div><label class="strike-label">Guard &amp; strike direction<select id="battle-direction" aria-label="Guard and strike direction"><option value="up">High</option><option value="left">Left</option><option value="right">Right</option><option value="down">Thrust</option></select></label><button data-move="block">Guard</button><button data-battle="attack">Strike</button></div></div>
+  <p class="battle-hint">WASD Move · Drag to look · F Lock mouse · Click Strike · Right click Guard · Q / E Turn</p>
+</section>
+<script type="module" src="src/app.mjs"></script>
+</body>
+</html>
